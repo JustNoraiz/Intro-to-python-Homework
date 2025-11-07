@@ -1,0 +1,6 @@
+print("Hello, I am a boy")
+print("Who started secondary school")
+print("and is new to the rules.") 
+print("There are new things such as")
+print("detentions, Homework club and clubs.")
+print("So far i only had one detention.")
